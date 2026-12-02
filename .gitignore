@@ -1,1 +1,4 @@
-
+data/
+ket_qua/
+.venv/
+__pycache__/
