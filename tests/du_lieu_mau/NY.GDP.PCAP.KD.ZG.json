@@ -1,0 +1,4370 @@
+[
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2024",
+    "value": 0.277358647887937,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2023",
+    "value": -0.594614604893181,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2022",
+    "value": 1.0147172667712,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2021",
+    "value": 1.72157250545652,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2020",
+    "value": -5.51611083521333,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2019",
+    "value": -0.801354122244689,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2018",
+    "value": -0.0640051941255706,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2017",
+    "value": 0.00154207180051458,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2016",
+    "value": -0.373426659266414,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2015",
+    "value": 0.195047809492081,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2014",
+    "value": 1.14400714688759,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2013",
+    "value": 1.79755555426181,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2012",
+    "value": -0.827397152064847,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2011",
+    "value": 1.04190827835093,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2010",
+    "value": 2.49382116351494,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2009",
+    "value": -1.80600961701634,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2008",
+    "value": 1.63317109322863,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2007",
+    "value": 3.86883047212268,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2006",
+    "value": 3.82815757987287,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2005",
+    "value": 3.38831264636777,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2004",
+    "value": 2.88100545486436,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2003",
+    "value": 0.346408929145795,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2002",
+    "value": 1.24193215095556,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2001",
+    "value": 0.858397630284628,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2000",
+    "value": 0.537452922147111,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2024",
+    "value": 2.11770319005143,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2023",
+    "value": 1.20760367386683,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2022",
+    "value": 2.08027089264411,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2021",
+    "value": 0.158044421755463,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2020",
+    "value": -5.9882592891983,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2019",
+    "value": 0.798449950611996,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2018",
+    "value": 0.336503639808257,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2017",
+    "value": -0.335939423564639,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2016",
+    "value": -2.45468067370471,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2015",
+    "value": 0.201687513875925,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2014",
+    "value": 2.85364068079778,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2013",
+    "value": 3.19663766359375,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2012",
+    "value": 2.25119702126244,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2011",
+    "value": 2.00094533366727,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2010",
+    "value": 4.0522852338199,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2009",
+    "value": 3.21119767785272,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2008",
+    "value": 3.24513185503825,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2007",
+    "value": 2.50903560180902,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2006",
+    "value": 2.35271467955923,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2005",
+    "value": 2.83694211341692,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2004",
+    "value": 5.0593080412028,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2003",
+    "value": 2.69562168057567,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2002",
+    "value": 6.89670708186827,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2001",
+    "value": 2.34332989659511,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2000",
+    "value": 0.999259502939267,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2024",
+    "value": -0.170393051350814,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2023",
+    "value": -0.618659094254554,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2022",
+    "value": 4.56654175270586,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2021",
+    "value": 2.86183497876449,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2020",
+    "value": -7.25739207603075,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2019",
+    "value": -0.14754213781508,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2018",
+    "value": 0.861357587521198,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2017",
+    "value": -0.681450995163587,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2016",
+    "value": 1.19964765471721,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2015",
+    "value": 0.840584401735555,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2014",
+    "value": 0.20994989882179,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2013",
+    "value": -0.0184192331080624,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2012",
+    "value": 2.99674440011192,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2011",
+    "value": 1.47986834629212,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2010",
+    "value": 2.6675614999516,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2009",
+    "value": -1.77742408482604,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2008",
+    "value": 2.94388275607453,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2007",
+    "value": 2.02973818546918,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2006",
+    "value": 3.76799825944971,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2005",
+    "value": 3.10241221994009,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2004",
+    "value": 6.57881858398423,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2003",
+    "value": 1.78073866579467,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2002",
+    "value": -1.1020939291333,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2001",
+    "value": -0.302783165520793,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2000",
+    "value": 3.79848131815213,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2024",
+    "value": 12.8498912691004,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2023",
+    "value": 8.26125371691218,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2022",
+    "value": 14.2784672783565,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2021",
+    "value": 6.76081374499473,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2020",
+    "value": -9.60221451017202,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2019",
+    "value": 0.0597363324265814,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2018",
+    "value": 0.355868797009421,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2017",
+    "value": -1.31455852532122,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2016",
+    "value": -3.69329542885677,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2015",
+    "value": -0.704416193082665,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2014",
+    "value": 1.90649605074414,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2013",
+    "value": 0.871241055399167,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2012",
+    "value": 3.44106475940104,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2011",
+    "value": 0.247458454934588,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2010",
+    "value": 0.542414635361752,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2009",
+    "value": -3.90868854825267,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2008",
+    "value": 1.05232469729881,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2007",
+    "value": 3.18384924816124,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2006",
+    "value": 7.20483482650496,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2005",
+    "value": 5.19545531013348,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2004",
+    "value": 3.89033671450154,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2003",
+    "value": 5.2420892174536,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2002",
+    "value": 3.15227269062193,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2001",
+    "value": 1.29493805381942,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2000",
+    "value": 3.87018281578848,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2024",
+    "value": 2.21955805173253,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2023",
+    "value": 0.607893264663147,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2022",
+    "value": 4.17906033122961,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2021",
+    "value": 7.64692428388101,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2020",
+    "value": -2.68153713428568,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2019",
+    "value": 4.24672117209575,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2018",
+    "value": 5.22409901899552,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2017",
+    "value": 5.42597031137817,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2016",
+    "value": 3.13298217976458,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2015",
+    "value": 4.3120641222167,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2014",
+    "value": 3.55146004249337,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2013",
+    "value": 1.01726952998634,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2012",
+    "value": 1.07524304117976,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2011",
+    "value": 3.84661785855246,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2010",
+    "value": 1.90703503663352,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2009",
+    "value": -3.43701704815558,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2008",
+    "value": 4.33536357522961,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2007",
+    "value": 6.73616028834196,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2006",
+    "value": 6.91221515543346,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2005",
+    "value": 5.19661103320537,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2004",
+    "value": 6.16524254096342,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2003",
+    "value": 4.32419131817817,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2002",
+    "value": 4.22026823155539,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2001",
+    "value": 3.75911997051541,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2000",
+    "value": 4.53384669377081,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2024",
+    "value": 2.67161745358622,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2023",
+    "value": 2.90876376353286,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2022",
+    "value": 4.84453271053842,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2021",
+    "value": 6.37999557233448,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2020",
+    "value": -5.4400239365694,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2019",
+    "value": 1.02983723771032,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2018",
+    "value": 2.35651768283216,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2017",
+    "value": 3.18065898614314,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2016",
+    "value": 2.77110914786654,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2015",
+    "value": 2.83056375227753,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2014",
+    "value": 2.56912155368173,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2013",
+    "value": 2.53647741773111,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2012",
+    "value": 2.6865048912387,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2011",
+    "value": 3.34306398790328,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2010",
+    "value": 4.74780388261237,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2009",
+    "value": -0.915870722271009,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2008",
+    "value": 1.85626993810874,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2007",
+    "value": 4.05875094343666,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2006",
+    "value": 4.39389736512518,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2005",
+    "value": 4.20329175625717,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2004",
+    "value": 4.54613092177422,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2003",
+    "value": 3.15779649052561,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2002",
+    "value": -0.0279528860996408,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2001",
+    "value": -0.643413408896379,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2000",
+    "value": 2.42175279891799,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2024",
+    "value": 3.55691990787246,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2023",
+    "value": 3.8606314459925,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2022",
+    "value": 2.85670794016096,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2021",
+    "value": 6.22497809091041,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2020",
+    "value": -0.497934943199624,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2019",
+    "value": 3.50363639067479,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2018",
+    "value": 4.18244588423124,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2017",
+    "value": 4.29848167731322,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2016",
+    "value": 3.89817538925151,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2015",
+    "value": 4.00952694492619,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2014",
+    "value": 4.12375338889497,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2013",
+    "value": 4.43288050025224,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2012",
+    "value": 4.41038264709776,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2011",
+    "value": 4.61621170391327,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2010",
+    "value": 6.87351072245291,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2009",
+    "value": 1.79718077921633,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2008",
+    "value": 3.64279760220691,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2007",
+    "value": 6.7288450389849,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2006",
+    "value": 5.72385116393706,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2005",
+    "value": 5.17311747405313,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2004",
+    "value": 5.06316007610523,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2003",
+    "value": 4.09254210065318,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2002",
+    "value": 3.56885965302635,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2001",
+    "value": 2.33956229694405,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2000",
+    "value": 4.54226027830124,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2024",
+    "value": 4.77787846869346,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2023",
+    "value": 5.06477413781157,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2022",
+    "value": 3.30618636605675,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2021",
+    "value": 7.38179701685718,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2020",
+    "value": 0.886025683608011,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2019",
+    "value": 5.30385584335862,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2018",
+    "value": 5.85535773398644,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2017",
+    "value": 5.86165238725506,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2016",
+    "value": 5.71490280788431,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2015",
+    "value": 5.85095061344111,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2014",
+    "value": 6.15500973980136,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2013",
+    "value": 6.40074360449647,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2012",
+    "value": 6.6443476096544,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2011",
+    "value": 7.73894374147768,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2010",
+    "value": 9.08203525778355,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2009",
+    "value": 7.20749857243838,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2008",
+    "value": 7.80267055126997,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2007",
+    "value": 11.5672255327509,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2006",
+    "value": 10.19162801539,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2005",
+    "value": 9.16614466585406,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2004",
+    "value": 8.27123496539188,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2003",
+    "value": 8.10160174464274,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2002",
+    "value": 7.19231175356295,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2001",
+    "value": 5.98362061291363,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2000",
+    "value": 6.64888532602366,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2024",
+    "value": 4.77973493423065,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2023",
+    "value": 5.06670866269425,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2022",
+    "value": 3.30781621562525,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2021",
+    "value": 7.38221560541787,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2020",
+    "value": 0.884981442616478,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2019",
+    "value": 5.30193148106362,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2018",
+    "value": 5.8524879613618,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2017",
+    "value": 5.8574700468068,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2016",
+    "value": 5.71122032988794,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2015",
+    "value": 5.8472471862228,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2014",
+    "value": 6.15051576833339,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2013",
+    "value": 6.39523730665785,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2012",
+    "value": 6.63859541906406,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2011",
+    "value": 7.73420001764936,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2010",
+    "value": 9.07737250130174,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2009",
+    "value": 7.20289518287001,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2008",
+    "value": 7.79802432200789,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2007",
+    "value": 11.5622243474627,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2006",
+    "value": 10.1872499308363,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2005",
+    "value": 9.16256896869767,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2004",
+    "value": 8.26892170874704,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2003",
+    "value": 8.09750876250538,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2002",
+    "value": 7.18693756164426,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2001",
+    "value": 5.97904900892969,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2000",
+    "value": 6.64392365812525,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2024",
+    "value": 0.545219641950183,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2023",
+    "value": 0.0248648656330488,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2022",
+    "value": 3.38678918814924,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2021",
+    "value": 6.38975833856958,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2020",
+    "value": -6.15630180121195,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2019",
+    "value": 1.39914862569842,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2018",
+    "value": 1.5828493957671,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2017",
+    "value": 2.45196977684085,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2016",
+    "value": 1.5566937355231,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2015",
+    "value": 1.89731798491029,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2014",
+    "value": 1.30773675112921,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2013",
+    "value": -0.280801418636173,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2012",
+    "value": -1.11033604410056,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2011",
+    "value": 1.97867787711314,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2010",
+    "value": 1.87637208004352,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2009",
+    "value": -4.78316845451127,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2008",
+    "value": -0.0432105023548814,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2007",
+    "value": 2.5088357755932,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2006",
+    "value": 2.87230278130902,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2005",
+    "value": 1.2835598283045,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2004",
+    "value": 1.7854024587285,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2003",
+    "value": 0.244517142167339,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2002",
+    "value": 0.530590861385406,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2001",
+    "value": 1.91217366103731,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2000",
+    "value": 3.60254366967506,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2024",
+    "value": 1.199278669224,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2023",
+    "value": 0.988204992102396,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2022",
+    "value": 3.44025443414296,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2021",
+    "value": 6.74191918034795,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2020",
+    "value": -5.55321212206002,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2019",
+    "value": 1.44343229492254,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2018",
+    "value": 1.80967487730916,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2017",
+    "value": 2.56946861228791,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2016",
+    "value": 1.45532021114056,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2015",
+    "value": 1.63218257629063,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2014",
+    "value": 1.53140424801559,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2013",
+    "value": 0.496073568531074,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2012",
+    "value": -0.0719576884643089,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2011",
+    "value": 2.09220686614646,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2010",
+    "value": 2.26402343957268,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2009",
+    "value": -4.78674578394286,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2008",
+    "value": 0.617539745622281,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2007",
+    "value": 3.41068913365028,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2006",
+    "value": 3.58790921212622,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2005",
+    "value": 2.44437982452217,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2004",
+    "value": 2.88140002294352,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2003",
+    "value": 1.55170945251342,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "NY.GDP.PCAP.KD.ZG",
+      "value": "GDP per capita growth (annual %)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2002",
+    "value": 1.38674827049536,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  }
+]

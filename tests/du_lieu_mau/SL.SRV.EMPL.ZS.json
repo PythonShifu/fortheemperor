@@ -1,0 +1,4066 @@
+[
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2024",
+    "value": 34.2977111919012,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2023",
+    "value": 33.6967049509918,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2022",
+    "value": 33.6081619000381,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2021",
+    "value": 32.7940798485352,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2020",
+    "value": 33.0261568695551,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2019",
+    "value": 34.5483996115138,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2018",
+    "value": 33.5381424689252,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2017",
+    "value": 32.6873169327904,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2016",
+    "value": 32.0982958374921,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2015",
+    "value": 31.5469036017198,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2014",
+    "value": 31.0444810877045,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2013",
+    "value": 30.3886859838973,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2012",
+    "value": 30.6136936599094,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2011",
+    "value": 30.1521447448849,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2010",
+    "value": 29.8023909576755,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2009",
+    "value": 29.0800077037936,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2008",
+    "value": 28.859947033116,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2007",
+    "value": 28.6043096345486,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2006",
+    "value": 28.2971521723929,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2005",
+    "value": 27.9728340220678,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2004",
+    "value": 27.8124407883343,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2003",
+    "value": 27.686228472117,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2002",
+    "value": 27.6883224524139,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2001",
+    "value": 27.9343451391244,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZH",
+      "value": "Africa Eastern and Southern"
+    },
+    "countryiso3code": "AFE",
+    "date": "2000",
+    "value": 28.0808808878066,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2024",
+    "value": 42.8444171031345,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2023",
+    "value": 42.3209412499739,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2022",
+    "value": 41.8018684961498,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2021",
+    "value": 41.5474382777057,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2020",
+    "value": 41.3303161402868,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2019",
+    "value": 42.9085252453928,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2018",
+    "value": 42.1065283176248,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2017",
+    "value": 41.471315196364,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2016",
+    "value": 40.9621083680245,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2015",
+    "value": 40.6885735664043,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2014",
+    "value": 40.0980130905729,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2013",
+    "value": 39.48709703262,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2012",
+    "value": 38.951080048737,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2011",
+    "value": 38.3899059713716,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2010",
+    "value": 37.7380278672999,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2009",
+    "value": 36.866420340266,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2008",
+    "value": 36.1719084782712,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2007",
+    "value": 35.5169299517533,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2006",
+    "value": 34.8862254089934,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2005",
+    "value": 34.3715747529269,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2004",
+    "value": 33.855468813797,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2003",
+    "value": 33.3091129074973,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2002",
+    "value": 32.8943744779501,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2001",
+    "value": 32.6998616040168,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "ZI",
+      "value": "Africa Western and Central"
+    },
+    "countryiso3code": "AFW",
+    "date": "2000",
+    "value": 32.3926859217794,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2024",
+    "value": 59.8753931860817,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2023",
+    "value": 59.7692426941492,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2022",
+    "value": 59.1439779185341,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2021",
+    "value": 58.4202146160784,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2020",
+    "value": 58.1157836170688,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2019",
+    "value": 57.6937138109799,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2018",
+    "value": 57.487301358851,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2017",
+    "value": 56.5374267452176,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2016",
+    "value": 56.6270316718039,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2015",
+    "value": 56.2550526994313,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2014",
+    "value": 55.5721120555936,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2013",
+    "value": 55.170165912626,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2012",
+    "value": 54.6481941036209,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2011",
+    "value": 53.8959448971216,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2010",
+    "value": 53.0156897412547,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2009",
+    "value": 52.6864244862693,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2008",
+    "value": 52.0317762642692,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2007",
+    "value": 51.5363947745536,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2006",
+    "value": 51.3648037059518,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2005",
+    "value": 51.1210845321556,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2004",
+    "value": 50.8473643975968,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2003",
+    "value": 51.2756071647319,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2002",
+    "value": 51.0902468570911,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2001",
+    "value": 50.0527636133236,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "1A",
+      "value": "Arab World"
+    },
+    "countryiso3code": "ARB",
+    "date": "2000",
+    "value": 49.1435140997432,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2024",
+    "value": 70.799098747026,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2023",
+    "value": 70.7403430891539,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2022",
+    "value": 70.7987016059043,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2021",
+    "value": 70.4851292884347,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2020",
+    "value": 70.6749933544129,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2019",
+    "value": 70.7521223810338,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2018",
+    "value": 69.9458225398757,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2017",
+    "value": 69.9276426473679,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2016",
+    "value": 69.5192298941602,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2015",
+    "value": 69.155304386917,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2014",
+    "value": 68.7738130219027,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2013",
+    "value": 68.4531106544339,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2012",
+    "value": 68.2525931559282,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2011",
+    "value": 68.0097093239212,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2010",
+    "value": 67.1941036450272,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2009",
+    "value": 66.5053397375339,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2008",
+    "value": 65.767124427705,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2007",
+    "value": 65.6979271478435,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2006",
+    "value": 65.4860502867425,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2005",
+    "value": 65.2707380516865,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2004",
+    "value": 65.2595532372455,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2003",
+    "value": 65.6313940751223,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2002",
+    "value": 65.0021678668365,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2001",
+    "value": 64.0817726497804,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "S3",
+      "value": "Caribbean small states"
+    },
+    "countryiso3code": "CSS",
+    "date": "2000",
+    "value": 64.3258998448147,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2024",
+    "value": 62.955468023037,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2023",
+    "value": 61.8094023462855,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2022",
+    "value": 61.2005404695716,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2021",
+    "value": 60.8644786608161,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2020",
+    "value": 60.0883936894178,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2019",
+    "value": 59.9457238675866,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2018",
+    "value": 59.5767005413875,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2017",
+    "value": 59.3118536977702,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2016",
+    "value": 59.2680782765985,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2015",
+    "value": 59.0329793760065,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2014",
+    "value": 58.305651555669,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2013",
+    "value": 58.0862184263358,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2012",
+    "value": 57.5210539099781,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2011",
+    "value": 57.0608552762527,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2010",
+    "value": 56.8584850529502,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2009",
+    "value": 56.0996649883164,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2008",
+    "value": 54.3978013066686,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2007",
+    "value": 54.2671315250499,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2006",
+    "value": 54.039515507063,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2005",
+    "value": 53.1992168616567,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2004",
+    "value": 52.667033356862,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2003",
+    "value": 51.6860548571329,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2002",
+    "value": 51.1336227644505,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2001",
+    "value": 50.2031835247966,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "B8",
+      "value": "Central Europe and the Baltics"
+    },
+    "countryiso3code": "CEB",
+    "date": "2000",
+    "value": 49.4482081197655,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2024",
+    "value": 43.0359638519892,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2023",
+    "value": 42.4868828619351,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2022",
+    "value": 42.240539023977,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2021",
+    "value": 42.2103991280772,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2020",
+    "value": 42.0783881531641,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2019",
+    "value": 43.6372378448562,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2018",
+    "value": 43.0006967948639,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2017",
+    "value": 42.1817518377007,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2016",
+    "value": 41.4657338992315,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2015",
+    "value": 40.7108021874196,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2014",
+    "value": 39.9580193903974,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2013",
+    "value": 39.4338660085644,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2012",
+    "value": 38.9100774714198,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2011",
+    "value": 38.2412433265795,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2010",
+    "value": 37.627883607489,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2009",
+    "value": 37.3076207905271,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2008",
+    "value": 36.8154070547197,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2007",
+    "value": 36.4997628407401,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2006",
+    "value": 36.1298785956201,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2005",
+    "value": 35.5779310299796,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2004",
+    "value": 35.2701985795278,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2003",
+    "value": 34.5950896258389,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2002",
+    "value": 34.1889282942924,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2001",
+    "value": 33.8203664872541,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "V2",
+      "value": "Early-demographic dividend"
+    },
+    "countryiso3code": "EAR",
+    "date": "2000",
+    "value": 33.4056555152751,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2024",
+    "value": 49.5137438759257,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2023",
+    "value": 49.0736724935395,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2022",
+    "value": 48.2858143978562,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2021",
+    "value": 48.554740320802,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2020",
+    "value": 48.2687163853332,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2019",
+    "value": 47.7586923888732,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2018",
+    "value": 47.0885998929594,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2017",
+    "value": 46.5283433572732,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2016",
+    "value": 46.0692830854019,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2015",
+    "value": 45.3830004047856,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2014",
+    "value": 43.9948280202982,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2013",
+    "value": 42.4468933467233,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2012",
+    "value": 40.6994504223595,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2011",
+    "value": 40.3320959149131,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2010",
+    "value": 39.5045890586897,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2009",
+    "value": 39.0228471020563,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2008",
+    "value": 38.2629998041567,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2007",
+    "value": 37.6163498589815,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2006",
+    "value": 37.2976946635727,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2005",
+    "value": 36.4536890292823,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2004",
+    "value": 35.8908836176745,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2003",
+    "value": 34.6189439495196,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2002",
+    "value": 34.1543371084999,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2001",
+    "value": 33.4729218654086,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z4",
+      "value": "East Asia & Pacific"
+    },
+    "countryiso3code": "EAS",
+    "date": "2000",
+    "value": 31.7176261018131,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2024",
+    "value": 46.6195086807058,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2023",
+    "value": 46.2014177250231,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2022",
+    "value": 45.3431885785627,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2021",
+    "value": 45.7081966356023,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2020",
+    "value": 45.3671710336408,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2019",
+    "value": 44.8425750356599,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2018",
+    "value": 44.1724329882583,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2017",
+    "value": 43.5874574836679,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2016",
+    "value": 43.1177448983783,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2015",
+    "value": 42.4219053395499,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2014",
+    "value": 40.9292596352861,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2013",
+    "value": 39.2475964791959,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2012",
+    "value": 37.3525916734012,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2011",
+    "value": 36.9745145965124,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2010",
+    "value": 36.0863431051804,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2009",
+    "value": 35.5815131917881,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2008",
+    "value": 34.7584500201196,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2007",
+    "value": 34.0775612072058,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2006",
+    "value": 33.7531720683569,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2005",
+    "value": 32.8324587477991,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2004",
+    "value": 32.2709212137079,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2003",
+    "value": 30.9345803950401,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2002",
+    "value": 30.4067125464045,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2001",
+    "value": 29.713370552202,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "4E",
+      "value": "East Asia & Pacific (excluding high income)"
+    },
+    "countryiso3code": "EAP",
+    "date": "2000",
+    "value": 27.8390217937317,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2024",
+    "value": 46.9889034401673,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2023",
+    "value": 46.5678497582572,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2022",
+    "value": 45.7045601961562,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2021",
+    "value": 46.0710506636433,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2020",
+    "value": 45.7266670017552,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2019",
+    "value": 45.1724581980778,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2018",
+    "value": 44.4959724245056,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2017",
+    "value": 43.9039980303822,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2016",
+    "value": 43.4282684169194,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2015",
+    "value": 42.7268947347517,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2014",
+    "value": 41.2139428202321,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2013",
+    "value": 39.5106187325529,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2012",
+    "value": 37.5902341818534,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2011",
+    "value": 37.2107062318778,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2010",
+    "value": 36.3142100570233,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2009",
+    "value": 35.8056970813264,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2008",
+    "value": 34.973746867469,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2007",
+    "value": 34.2871360742399,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2006",
+    "value": 33.9622545256888,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2005",
+    "value": 33.0319717373172,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2004",
+    "value": 32.467216543824,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2003",
+    "value": 31.115632035103,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2002",
+    "value": 30.584491358699,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2001",
+    "value": 29.8847361023269,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "T4",
+      "value": "East Asia & Pacific (IDA & IBRD countries)"
+    },
+    "countryiso3code": "TEA",
+    "date": "2000",
+    "value": 27.9870154201257,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2024",
+    "value": 74.4252306962727,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2023",
+    "value": 74.1951474637658,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2022",
+    "value": 73.8031387890328,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2021",
+    "value": 73.5579263609658,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2020",
+    "value": 73.5196954929088,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2019",
+    "value": 73.461999983628,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2018",
+    "value": 73.3714584570608,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2017",
+    "value": 73.2230557927179,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2016",
+    "value": 73.1800459904775,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2015",
+    "value": 72.9078012573665,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2014",
+    "value": 72.7568712370505,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2013",
+    "value": 72.4517533032116,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2012",
+    "value": 71.8631600435785,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2011",
+    "value": 71.6000042425635,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2010",
+    "value": 70.8145227668152,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2009",
+    "value": 70.203073377834,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2008",
+    "value": 69.0957218333213,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2007",
+    "value": 67.9106526245457,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2006",
+    "value": 67.6112178262056,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2005",
+    "value": 67.3922293497966,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2004",
+    "value": 66.8295733947907,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2003",
+    "value": 66.2854755237595,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2002",
+    "value": 65.5916941794169,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2001",
+    "value": 65.0930930561134,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "XC",
+      "value": "Euro area"
+    },
+    "countryiso3code": "EMU",
+    "date": "2000",
+    "value": 64.6268911067035,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2024",
+    "value": 69.3714087281351,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2023",
+    "value": 69.1102149348989,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2022",
+    "value": 68.5536075170422,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "SL.SRV.EMPL.ZS",
+      "value": "Employment in services (% of total employment) (modeled ILO estimate)"
+    },
+    "country": {
+      "id": "Z7",
+      "value": "Europe & Central Asia"
+    },
+    "countryiso3code": "ECS",
+    "date": "2021",
+    "value": 67.8803202489294,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  }
+]
