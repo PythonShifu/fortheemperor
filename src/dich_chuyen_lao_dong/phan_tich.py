@@ -6,6 +6,7 @@ import pandas as pd
 import yaml
 
 
+# Phần 1. Các loại lỗi và tên cột dùng trong đồ án
 class LoiDuAnError(Exception):
     """Ngoai le co so cho toan bo chuong trinh phan tich du lieu."""
 
@@ -32,6 +33,7 @@ NHOM_LAO_DONG = ["thap", "trung_binh", "cao"]
 TIEU_VUNG_DOI_CHIEU = ("South-eastern Asia", "Eastern Asia")
 
 
+# Phần 2. Hàm phụ để tính trung bình, trung vị và thứ hạng
 def doc_cac_dong(bang):
     """Chuyển DataFrame thành danh sách từ điển, dùng None cho ô thiếu."""
     bang = bang.astype(object)
@@ -101,6 +103,7 @@ def tinh_theo_nam_va_nhom(cac_dong, cac_nam):
     return bang
 
 
+# Phần 3. Cấu hình nhóm, chỉ tiêu và số chữ số làm tròn
 class CauHinhPhanTich:
     """Luu tru tham so phan tich doc tu tep cau_hinh.yaml."""
 
@@ -131,6 +134,7 @@ class CauHinhPhanTich:
         )
 
 
+# Phần 4. Tạo bộ phân tích và kiểm tra bảng đầu vào
 class BoPhanTichToanCau:
     """Thong ke mo ta, tong hop theo nhom va phan tich dich chuyen lao dong.
 
@@ -201,6 +205,7 @@ class BoPhanTichToanCau:
                     f"Cot '{cot}' chi chua gia tri thieu (NaN)."
                 )
 
+    # Phần 5. Tính thống kê mô tả và tổng hợp theo nhóm
     def thong_ke_mo_ta(self) -> dict[str, dict[str, float]]:
         """Tinh cac chi so thong ke mo ta cho toan bo cot du lieu so."""
         le = self.cau_hinh.so_chu_so_lam_tron
@@ -255,6 +260,7 @@ class BoPhanTichToanCau:
             ket_qua.append(dong)
         return pd.DataFrame(ket_qua).round(self.cau_hinh.so_chu_so_lam_tron)
 
+    # Phần 6. Chia nhóm lao động và tính chênh lệch theo năm
     def _chuan_bi_du_lieu_lao_dong(self):
         """Kiểm tra từng dòng và phân nhóm lao động dịch vụ."""
         self.kiem_tra_hop_le(self.du_lieu, COT_BAT_BUOC_LAO_DONG)
@@ -346,6 +352,7 @@ class BoPhanTichToanCau:
             ket_qua[ten] = doc_cac_dong(bang.round(self.cau_hinh.so_chu_so_lam_tron))
         return ket_qua
 
+    # Phần 7. Đối chiếu Việt Nam với Đông Nam Á và Đông Á
     def doi_chieu_viet_nam(self) -> pd.DataFrame:
         """Tra ve bang doi chieu Viet Nam voi Dong Nam A va Dong A.
 
@@ -405,6 +412,7 @@ class BoPhanTichToanCau:
             bang[cot] = bang[cot].astype("Int64")
         return bang
 
+    # Phần 8. Chọn cách trả lời câu hỏi phân tích
     def tra_loi_cau_hoi_chinh(self) -> dict[str, object]:
         """Tra ve so lieu theo nhom va doi chieu Viet Nam theo tung nam.
 
@@ -457,6 +465,7 @@ class BoPhanTichToanCau:
         }
 
 
+# Phần 9. Hai hàm gọi từ bên ngoài lớp
 def tong_hop(df: pd.DataFrame, theo: list[str]) -> pd.DataFrame:
     """Gom nhom theo cac cot trong `theo` va tra ve mot DataFrame.
 
