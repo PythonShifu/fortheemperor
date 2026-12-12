@@ -152,7 +152,7 @@ class BoNapApiWorldBank(BoNapDuLieu):
         return self.duong_dan_luu
 
 
-class BoNapCsvIso(BoNapDuLieu):
+class BoNapCsvKhuVuc(BoNapDuLieu):
     """Tai bang ma quoc gia va khu vuc ISO-3166."""
 
     def __init__(self, url: str, duong_dan_luu: str | Path) -> None:
@@ -376,7 +376,7 @@ class BoQuanLyNap:
             BoNapApiWorldBank(ma, thu_muc_raw / f"{ma}.json")
             for ma in CAC_CHI_SO_WORLD_BANK
         ]
-        self.cac_bo_nap.append(BoNapCsvIso(URL_ISO, thu_muc_external / TEN_TEP_ISO))
+        self.cac_bo_nap.append(BoNapCsvKhuVuc(URL_ISO, thu_muc_external / TEN_TEP_ISO))
         self.bo_hop_nhat = BoHopNhatDuLieu(self.duong_dan_goc)
 
     def tai_tat_ca(self) -> list[Path]:
