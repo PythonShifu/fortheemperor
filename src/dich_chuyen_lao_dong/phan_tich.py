@@ -2,7 +2,6 @@ from __future__ import annotations
 
 from pathlib import Path
 
-import numpy as np
 import pandas as pd
 import yaml
 
@@ -256,47 +255,59 @@ class BoPhanTichToanCau:
             ket_qua.append(dong)
         return pd.DataFrame(ket_qua).round(self.cau_hinh.so_chu_so_lam_tron)
 
-    def _chuan_bi_du_lieu_lao_dong(self) -> pd.DataFrame:
-        """Kiem tra du lieu, loc giai doan 2000–2024 va chia ba nhom lao dong."""
+    def _chuan_bi_du_lieu_lao_dong(self):
+        """Kiểm tra từng dòng và phân nhóm lao động dịch vụ."""
         self.kiem_tra_hop_le(self.du_lieu, COT_BAT_BUOC_LAO_DONG)
-        du_lieu = self.du_lieu[COT_BAT_BUOC_LAO_DONG].copy()
-        ma_iso3 = du_lieu["ma_iso3"].astype("string")
-        if not ma_iso3.str.fullmatch("[A-Z]{3}", na=False).all():
-            raise LoiDuAnError("Moi dong phai co ma quoc gia ISO-3 gom ba chu cai in hoa.")
-
-        for cot in ["nam", *CHI_TIEU_LAO_DONG]:
-            gia_tri = du_lieu[cot].dropna()
-            if (
-                not pd.api.types.is_numeric_dtype(gia_tri)
-                or pd.api.types.is_bool_dtype(gia_tri)
-                or pd.api.types.is_complex_dtype(gia_tri)
-                or not np.isfinite(gia_tri).all()
-            ):
+        bang = self.du_lieu[COT_BAT_BUOC_LAO_DONG]
+        for cot in ["nam"] + CHI_TIEU_LAO_DONG:
+            if not pd.api.types.is_float_dtype(bang[cot]) and not pd.api.types.is_integer_dtype(bang[cot]):
                 raise LoiDuAnError(f"Cot '{cot}' phai chua cac gia tri so thuc huu han.")
 
-        nam = du_lieu["nam"]
-        if nam.isna().any() or (nam % 1 != 0).any():
-            raise LoiDuAnError("Cot 'nam' phai co nam nguyen tren moi dong.")
-        du_lieu = du_lieu.loc[nam.between(2000, 2024)].copy()
-        if du_lieu.empty:
+        ket_qua = []
+        da_gap = set()
+        for dong in doc_cac_dong(bang):
+            ma = dong["ma_iso3"]
+            if not isinstance(ma, str) or len(ma) != 3:
+                raise LoiDuAnError("Moi dong phai co ma quoc gia ISO-3 gom ba chu cai in hoa.")
+            for chu in ma:
+                if chu < "A" or chu > "Z":
+                    raise LoiDuAnError("Moi dong phai co ma quoc gia ISO-3 gom ba chu cai in hoa.")
+
+            for cot in ["nam"] + CHI_TIEU_LAO_DONG:
+                x = dong[cot]
+                if x is not None and not float("-inf") < x < float("inf"):
+                    raise LoiDuAnError(f"Cot '{cot}' phai chua cac gia tri so thuc huu han.")
+
+            nam = dong["nam"]
+            if nam is None or nam % 1 != 0:
+                raise LoiDuAnError("Cot 'nam' phai co nam nguyen tren moi dong.")
+            if not 2000 <= nam <= 2024:
+                continue
+
+            nam = int(nam)
+            if (ma, nam) in da_gap:
+                raise LoiDuAnError("Moi cap ma quoc gia va nam chi duoc xuat hien mot lan.")
+            da_gap.add((ma, nam))
+            for cot in [COT_LAO_DONG, COT_CHE_TAO]:
+                x = dong[cot]
+                if x is not None and not 0 <= x <= 100:
+                    raise LoiDuAnError(f"Cot '{cot}' phai nam trong khoang 0–100%.")
+
+            dong["nam"] = nam
+            x = dong[COT_LAO_DONG]
+            if x is None:
+                nhom = None
+            elif x < 40:
+                nhom = "thap"
+            elif x <= 60:
+                nhom = "trung_binh"
+            else:
+                nhom = "cao"
+            dong[COT_NHOM_LAO_DONG] = nhom
+            ket_qua.append(dong)
+        if len(ket_qua) == 0:
             raise DuLieuRongError("Khong co du lieu trong giai doan 2000–2024.")
-        du_lieu["nam"] = du_lieu["nam"].astype(int)
-        if du_lieu.duplicated(["ma_iso3", "nam"]).any():
-            raise LoiDuAnError("Moi cap ma quoc gia va nam chi duoc xuat hien mot lan.")
-
-        for cot in (COT_LAO_DONG, COT_CHE_TAO):
-            if not du_lieu[cot].dropna().between(0, 100).all():
-                raise LoiDuAnError(f"Cot '{cot}' phai nam trong khoang 0–100%.")
-
-        # Hai moc 40% va 60% cung thuoc nhom trung binh.
-        lao_dong = du_lieu[COT_LAO_DONG]
-        du_lieu.loc[lao_dong < 40, COT_NHOM_LAO_DONG] = "thap"
-        du_lieu.loc[lao_dong.between(40, 60), COT_NHOM_LAO_DONG] = "trung_binh"
-        du_lieu.loc[lao_dong > 60, COT_NHOM_LAO_DONG] = "cao"
-        du_lieu[COT_NHOM_LAO_DONG] = pd.Categorical(
-            du_lieu[COT_NHOM_LAO_DONG], categories=NHOM_LAO_DONG, ordered=True
-        )
-        return du_lieu
+        return pd.DataFrame(ket_qua)
 
     def _phan_tich_lao_dong(self):
         """Tính trung bình theo năm và nhóm, rồi đối chiếu Việt Nam."""
@@ -392,7 +403,6 @@ class BoPhanTichToanCau:
         for ten in chi_tieu:
             cot = f"{ten}_hang_viet_nam"
             bang[cot] = bang[cot].astype("Int64")
-            # Giữ None khi bảng được chuyển thành danh sách từ điển.
         return bang
 
     def tra_loi_cau_hoi_chinh(self) -> dict[str, object]:
