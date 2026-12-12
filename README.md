@@ -4,6 +4,28 @@
 
 Trong giai đoạn 2000–2024 trên toàn cầu, tỷ trọng giá trị gia tăng công nghiệp chế tạo công nghệ trung bình – cao (% tổng ngành chế tạo) và tốc độ tăng trưởng GDP bình quân đầu người (%/năm) thay đổi và chênh lệch ra sao giữa ba nhóm quốc gia theo tỷ trọng lao động dịch vụ (thấp < 40%, trung bình 40–60% và cao > 60%), và Việt Nam đang ở vị trí nào khi đối chiếu với các quốc gia Đông Nam Á và Đông Á?
 
+## Chạy notebook khảo sát trên Windows
+
+Từ thư mục gốc dự án, kiểm tra `python --version` và dùng Python 3.12 để tạo môi trường. Nếu máy đang dùng phiên bản khác, thay `python` bằng đường dẫn đầy đủ tới trình thông dịch Python 3.12.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+Đặt các tệp chỉ tiêu World Bank vào `data/raw/` và danh mục quốc gia ISO-3166 vào `data/external/`. Có thể đặt tệp trong thư mục con. Nếu lưu kết quả API World Bank thành nhiều trang JSON, hãy đặt tên tệp riêng cho từng trang để notebook đọc được tất cả.
+
+Mở [notebook khảo sát](notebooks/1.0-khao-sat-ban-dau.ipynb) trong VS Code, chọn kernel Python từ `.venv\Scripts\python.exe` rồi bấm **Run All**.
+
+## Chạy phiên bản Python cơ bản
+
+Notebook dùng `csv`, `json`, vòng lặp và từ điển. Chạy **Run All** để lưu tối đa năm dòng vào `ket_qua/bang/mau_du_lieu_tho_5_dong.csv`.
+
+Chạy `.\.venv\Scripts\python.exe chay.py` để phân tích và vẽ. Nếu thiếu dữ liệu nguồn, chương trình liệt kê các tệp cần có và xuất ảnh giả lập vào `ket_qua/hinh_mau`. Để chạy đầy đủ, lưu một phản hồi cho mỗi URL chỉ tiêu bên dưới (đổi `per_page` thành `7000`) với tên `WB_<mã chỉ tiêu>.json` trong `data/raw`.
+
+Phần gom nhóm, tính trung bình và xếp hạng dùng danh sách và từ điển. DataFrame giữ kiểu đầu vào cho các hàm cũ. Matplotlib xuất ba PNG ở 200 dpi.
+
+
 ## Nguồn dữ liệu
 
 ### Nguồn dữ liệu 1: World Bank
