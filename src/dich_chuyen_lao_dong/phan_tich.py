@@ -8,19 +8,19 @@ import yaml
 
 # Phần 1. Các loại lỗi và tên cột dùng trong đồ án
 class LoiDuAnError(Exception):
-    """Ngoai le co so cho toan bo chuong trinh phan tich du lieu."""
+    """Ngoại lệ cơ sở của chương trình phân tích dữ liệu."""
 
 
 class DuLieuRongError(LoiDuAnError):
-    """Ngoai le phat ra khi bang du lieu dau vao rong."""
+    """Ngoại lệ phát sinh khi bảng dữ liệu đầu vào rỗng."""
 
 
 class ThieuCotError(LoiDuAnError):
-    """Ngoai le phat ra khi thieu mot hoac nhieu cot bat buoc."""
+    """Ngoại lệ phát sinh khi thiếu một hoặc nhiều cột bắt buộc."""
 
 
 class CotToanGiaTriThieuError(LoiDuAnError):
-    """Ngoai le phat ra khi mot cot chi chua gia tri thieu (NaN)."""
+    """Ngoại lệ phát sinh khi một cột chỉ chứa giá trị thiếu (NaN)."""
 
 
 COT_LAO_DONG = "ty_trong_lao_dong_dich_vu"
@@ -105,7 +105,7 @@ def tinh_theo_nam_va_nhom(cac_dong, cac_nam):
 
 # Phần 3. Cấu hình nhóm, chỉ tiêu và số chữ số làm tròn
 class CauHinhPhanTich:
-    """Luu tru tham so phan tich doc tu tep cau_hinh.yaml."""
+    """Lưu các tham số phân tích đọc từ tệp cau_hinh.yaml."""
 
     def __init__(self, cot_nhom_chinh=None, cot_chi_so_chinh=None, so_chu_so_lam_tron=2):
         self.cot_nhom_chinh = cot_nhom_chinh
@@ -114,7 +114,7 @@ class CauHinhPhanTich:
 
     @classmethod
     def tu_tep_yaml(cls, duong_dan: str | Path = "cau_hinh.yaml") -> CauHinhPhanTich:
-        """Nap cau hinh phan tich tu tep YAML neu tep ton tai."""
+        """Nạp cấu hình phân tích từ tệp YAML nếu tệp tồn tại."""
         tep = Path(duong_dan)
         if not tep.exists():
             return cls()
@@ -136,10 +136,10 @@ class CauHinhPhanTich:
 
 # Phần 4. Tạo bộ phân tích và kiểm tra bảng đầu vào
 class BoPhanTichToanCau:
-    """Thong ke mo ta, tong hop theo nhom va phan tich dich chuyen lao dong.
+    """Tính thống kê, tổng hợp theo nhóm và phân tích dịch chuyển lao động.
 
-    Bang lao dong co mot dong cho moi cap ma_iso3 va nam, cot tieu_vung theo
-    danh muc ISO-3166 va ba cot chi tieu tinh theo phan tram.
+    Mỗi dòng ứng với một cặp mã ISO-3 và năm. Cột tiểu vùng lấy từ danh mục
+    ISO-3166. Ba chỉ tiêu được tính theo phần trăm.
     """
 
     def __init__(
@@ -147,7 +147,7 @@ class BoPhanTichToanCau:
         du_lieu: pd.DataFrame,
         cau_hinh: CauHinhPhanTich | None = None,
     ) -> None:
-        """Khoi tao bo phan tich voi bang du lieu sach va doi tuong cau hinh."""
+        """Khởi tạo bộ phân tích với bảng dữ liệu sạch và đối tượng cấu hình."""
         self.cau_hinh = cau_hinh or CauHinhPhanTich.tu_tep_yaml()
         cot_bat_buoc = None
         if set(COT_BAT_BUOC_LAO_DONG).issubset(du_lieu.columns):
@@ -156,18 +156,18 @@ class BoPhanTichToanCau:
         self.du_lieu = du_lieu.copy()
 
     def __len__(self) -> int:
-        """Tra ve tong so ban ghi trong bang du lieu dang phan tich."""
+        """Trả về tổng số bản ghi trong bảng đang phân tích."""
         return len(self.du_lieu)
 
     def __repr__(self) -> str:
-        """Tra ve chuoi mo ta tom tat trang thai cua BoPhanTichToanCau."""
+        """Trả về chuỗi mô tả ngắn gọn bộ phân tích."""
         return (
             f"BoPhanTichToanCau(so_dong={len(self)}, "
             f"so_cot={len(self.du_lieu.columns)})"
         )
 
     def __getitem__(self, ten_cot: str) -> pd.Series:
-        """Truy xuat nhanh mot cot du lieu theo ten cot."""
+        """Truy xuất một cột dữ liệu theo tên cột."""
         if ten_cot not in self.du_lieu.columns:
             raise ThieuCotError(
                 f"Khong tim thay cot '{ten_cot}' trong {repr(self)}."
@@ -176,7 +176,7 @@ class BoPhanTichToanCau:
 
     @property
     def cac_cot_so(self) -> list[str]:
-        """Lay danh sach ten cac cot co kieu du lieu so."""
+        """Lấy danh sách tên các cột có kiểu dữ liệu số."""
         return list(self.du_lieu.select_dtypes(include="number").columns)
 
     @staticmethod
@@ -184,7 +184,7 @@ class BoPhanTichToanCau:
         df: pd.DataFrame,
         cot_bat_buoc: list[str] | None = None,
     ) -> None:
-        """Kiem tra tinh hop le cua bang du lieu cho cac ca bien bat buoc."""
+        """Kiểm tra bảng dữ liệu và các cột bắt buộc."""
         if df.empty:
             raise DuLieuRongError("Bang du lieu dau vao rong, khong the phan tich.")
         if not df.columns.is_unique:
@@ -207,7 +207,7 @@ class BoPhanTichToanCau:
 
     # Phần 5. Tính thống kê mô tả và tổng hợp theo nhóm
     def thong_ke_mo_ta(self) -> dict[str, dict[str, float]]:
-        """Tinh cac chi so thong ke mo ta cho toan bo cot du lieu so."""
+        """Tính thống kê mô tả cho tất cả các cột dữ liệu số."""
         le = self.cau_hinh.so_chu_so_lam_tron
         ket_qua: dict[str, dict[str, float]] = {}
 
@@ -354,11 +354,11 @@ class BoPhanTichToanCau:
 
     # Phần 7. Đối chiếu Việt Nam với Đông Nam Á và Đông Á
     def doi_chieu_viet_nam(self) -> pd.DataFrame:
-        """Tra ve bang doi chieu Viet Nam voi Dong Nam A va Dong A.
+        """Trả về bảng đối chiếu Việt Nam với Đông Nam Á và Đông Á.
 
-        Moi dong ung voi mot nam va mot tieu vung. Trung binh tinh tu cac
-        nuoc khac co du lieu. Chenh lech la gia tri Viet Nam tru trung binh
-        cua tieu vung, tinh theo diem phan tram.
+        Mỗi dòng ứng với một năm và một tiểu vùng. Trung bình tính từ các nước
+        khác có dữ liệu. Chênh lệch bằng giá trị Việt Nam trừ trung bình của
+        các nước đối chiếu, tính theo điểm phần trăm.
         """
         du_lieu = self._chuan_bi_du_lieu_lao_dong()
         bang = self._doi_chieu_viet_nam(du_lieu)
@@ -414,10 +414,10 @@ class BoPhanTichToanCau:
 
     # Phần 8. Chọn cách trả lời câu hỏi phân tích
     def tra_loi_cau_hoi_chinh(self) -> dict[str, object]:
-        """Tra ve so lieu theo nhom va doi chieu Viet Nam theo tung nam.
+        """Trả về số liệu theo nhóm và kết quả đối chiếu Việt Nam theo từng năm.
 
-        Chenh lech tinh theo diem phan tram. Khi doi chieu, so quan sat
-        dem cac nuoc co du lieu trong tieu vung, tru Viet Nam.
+        Chênh lệch tính theo điểm phần trăm. Số quan sát khi đối chiếu là số
+        nước khác Việt Nam có dữ liệu trong tiểu vùng.
         """
         if self.du_lieu.columns.intersection(CHI_TIEU_LAO_DONG).size:
             return self._phan_tich_lao_dong()
@@ -467,18 +467,18 @@ class BoPhanTichToanCau:
 
 # Phần 9. Hai hàm gọi từ bên ngoài lớp
 def tong_hop(df: pd.DataFrame, theo: list[str]) -> pd.DataFrame:
-    """Gom nhom theo cac cot trong `theo` va tra ve mot DataFrame.
+    """Gom nhóm theo các cột trong `theo` và trả về một DataFrame.
 
-    Moi cot so co bon thong ke: so gia tri hop le, tong, trung binh va trung vi.
+    Mỗi cột số có bốn thống kê gồm số giá trị hợp lệ, tổng, trung bình và trung vị.
     """
     bo_phan_tich = BoPhanTichToanCau(df)
     return bo_phan_tich.tong_hop_theo_nhom(theo=theo)
 
 
 def tra_loi_cau_hoi(df: pd.DataFrame) -> dict[str, object]:
-    """Tra ve ket qua theo nam, chenh lech giua nhom va doi chieu Viet Nam.
+    """Trả về kết quả theo năm, chênh lệch giữa nhóm và đối chiếu Việt Nam.
 
-    Voi du lieu lao dong, ket qua la cac danh sach ban ghi co the luu vao JSON.
+    Với dữ liệu lao động, kết quả là các danh sách bản ghi có thể lưu vào JSON.
     """
     bo_phan_tich = BoPhanTichToanCau(df)
     return bo_phan_tich.tra_loi_cau_hoi_chinh()
