@@ -1,0 +1,6 @@
+﻿indicator,country,countryiso3code,date,value,unit,obs_status,decimal
+"{'id': 'SL.SRV.EMPL.ZS', 'value': 'Employment in services (% of total employment) (modeled ILO estimate)'}","{'id': 'VN', 'value': 'Viet Nam'}",VNM,2024,39.8063485099891,,,0
+"{'id': 'SL.SRV.EMPL.ZS', 'value': 'Employment in services (% of total employment) (modeled ILO estimate)'}","{'id': 'VN', 'value': 'Viet Nam'}",VNM,2023,39.5494160842561,,,0
+"{'id': 'SL.SRV.EMPL.ZS', 'value': 'Employment in services (% of total employment) (modeled ILO estimate)'}","{'id': 'VN', 'value': 'Viet Nam'}",VNM,2022,35.8550348764279,,,0
+"{'id': 'SL.SRV.EMPL.ZS', 'value': 'Employment in services (% of total employment) (modeled ILO estimate)'}","{'id': 'VN', 'value': 'Viet Nam'}",VNM,2021,37.8460942595862,,,0
+"{'id': 'SL.SRV.EMPL.ZS', 'value': 'Employment in services (% of total employment) (modeled ILO estimate)'}","{'id': 'VN', 'value': 'Viet Nam'}",VNM,2020,36.3177224262355,,,0
