@@ -193,14 +193,6 @@ class BoLamSach:
         thong_ke["gia_tri_thieu"] = (self.bo_chuan_hoa.dem_gia_tri_thieu(bang))
         bang = self.bo_chuan_hoa.chuan_hoa_gia_tri_rong(bang)
 
-        # Kiem tra cac cot khoa va chi so chinh sau khi chuan hoa.
-        cac_cot_toan_thieu = [cot for cot in CAC_COT_KIEM_TRA_TOAN_THIEU if bang[cot].isna().all()]
-
-        if cac_cot_toan_thieu:
-            danh_sach_cot = ", ".join(cac_cot_toan_thieu)
-            logger.error("Lam sach that bai: cac cot bat buoc toan gia tri thieu: %s.", danh_sach_cot)
-            raise LoiLamSach("DataFrame co cot bat buoc toan gia tri thieu: " + danh_sach_cot + ".")
-
         # 2. Chuan hoa ma quoc gia va cac cot dang chu.
         bang, so_chuan_hoa_ma = (self.bo_chuan_hoa.chuan_hoa_ma_quoc_gia(bang))
         cac_cot_can_chuan_hoa = [cot for cot in CAC_COT_CHU if cot != "countryiso3code"]
@@ -211,6 +203,14 @@ class BoLamSach:
         bang, so_sai_nam = (self.bo_chuan_hoa.chuan_hoa_nam(bang))
         bang, so_sai_chi_so = (self.bo_chuan_hoa.chuan_hoa_chi_so(bang))
         thong_ke["kieu_sai"] = (so_sai_nam + so_sai_chi_so)
+
+        # Kiem tra cac cot khoa va chi so chinh sau khi chuan hoa kieu du lieu.
+        cac_cot_toan_thieu = [cot for cot in CAC_COT_KIEM_TRA_TOAN_THIEU if bang[cot].isna().all()]
+        
+        if cac_cot_toan_thieu:
+            danh_sach_cot = ", ".join(cac_cot_toan_thieu)
+            logger.error("Lam sach that bai: cac cot bat buoc toan gia tri thieu: %s.", danh_sach_cot)
+            raise LoiLamSach("DataFrame co cot bat buoc toan gia tri thieu: " + danh_sach_cot + ".")
 
         # 4. Loai bo cac dong thieu ma quoc gia hoac nam.
         so_dong_truoc_khi_loai_khoa = len(bang)
