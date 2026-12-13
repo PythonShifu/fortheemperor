@@ -25,7 +25,7 @@ CAC_COT_CHU = [
 CAC_COT_KIEM_TRA_TOAN_THIEU = (
     "countryiso3code",
     "nam",
-    "viec_lam_dich_vu"
+    *CAC_CHI_SO
 )
 
 CAC_KHOA_THONG_KE = (
@@ -178,7 +178,7 @@ class BoLamSach:
             raise LoiLamSach("DataFrame khong co ban ghi.")
 
         # Kiem tra cac cot khoa bat buoc.
-        cac_cot_bat_buoc = ["countryiso3code", "nam"]
+        cac_cot_bat_buoc = ["countryiso3code", "nam", *CAC_CHI_SO]
         cot_bi_thieu = [cot for cot in cac_cot_bat_buoc if cot not in df.columns]
 
         if cot_bi_thieu:
@@ -193,13 +193,8 @@ class BoLamSach:
         thong_ke["gia_tri_thieu"] = (self.bo_chuan_hoa.dem_gia_tri_thieu(bang))
         bang = self.bo_chuan_hoa.chuan_hoa_gia_tri_rong(bang)
 
-        # Chi kiem tra cac cot khoa va chi so chinh.
-        # Cac cot thong tin ISO va chi so phu co the toan gia tri thieu.
-        cac_cot_toan_thieu = [
-            cot
-            for cot in CAC_COT_KIEM_TRA_TOAN_THIEU if cot in bang.columns
-            and bang[cot].map(self.bo_chuan_hoa.la_gia_tri_thieu).all()
-        ]
+        # Kiem tra cac cot khoa va chi so chinh sau khi chuan hoa.
+        cac_cot_toan_thieu = [cot for cot in CAC_COT_KIEM_TRA_TOAN_THIEU if bang[cot].isna().all()]
 
         if cac_cot_toan_thieu:
             danh_sach_cot = ", ".join(cac_cot_toan_thieu)

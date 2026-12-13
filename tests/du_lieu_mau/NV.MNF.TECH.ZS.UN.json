@@ -5,396 +5,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "AFE",
-    "date": "2024",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2023",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2022",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2021",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2020",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2019",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2018",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2017",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2016",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2015",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2014",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2013",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2012",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2011",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2010",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2009",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2008",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2007",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2006",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2005",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2004",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2003",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2002",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
-    "date": "2001",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZH",
-      "value": "Africa Eastern and Southern"
-    },
-    "countryiso3code": "AFE",
+    "countryiso3code": "CHN",
     "date": "2000",
-    "value": null,
+    "value": 42.8772749627303,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -405,380 +21,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "AFW",
-    "date": "2024",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2023",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2022",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2021",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2020",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2019",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2018",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2017",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2016",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2015",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2014",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2013",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2012",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2011",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2010",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2009",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2008",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2007",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2006",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2005",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2004",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2003",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
-    "date": "2002",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
-    },
-    "countryiso3code": "AFW",
+    "countryiso3code": "CHN",
     "date": "2001",
-    "value": null,
+    "value": 42.7341833355441,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -789,380 +37,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "ZI",
-      "value": "Africa Western and Central"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "AFW",
-    "date": "2000",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2024",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2023",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2022",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2021",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2020",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2019",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2018",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2017",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2016",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2015",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2014",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2013",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2012",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2011",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2010",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2009",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2008",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2007",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2006",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2005",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2004",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2003",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
+    "countryiso3code": "CHN",
     "date": "2002",
-    "value": null,
+    "value": 43.8812616781535,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -1173,380 +53,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "1A",
-      "value": "Arab World"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "ARB",
-    "date": "2001",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "1A",
-      "value": "Arab World"
-    },
-    "countryiso3code": "ARB",
-    "date": "2000",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2024",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2023",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2022",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2021",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2020",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2019",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2018",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2017",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2016",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2015",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2014",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2013",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2012",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2011",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2010",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2009",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2008",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2007",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2006",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2005",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2004",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
+    "countryiso3code": "CHN",
     "date": "2003",
-    "value": null,
+    "value": 42.9526007649669,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -1557,380 +69,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "CSS",
-    "date": "2002",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2001",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "S3",
-      "value": "Caribbean small states"
-    },
-    "countryiso3code": "CSS",
-    "date": "2000",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2024",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2023",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2022",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2021",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2020",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2019",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2018",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2017",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2016",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2015",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2014",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2013",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2012",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2011",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2010",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2009",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2008",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2007",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2006",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2005",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
+    "countryiso3code": "CHN",
     "date": "2004",
-    "value": null,
+    "value": 42.396957207939,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -1941,380 +85,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "CEB",
-    "date": "2003",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2002",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2001",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "B8",
-      "value": "Central Europe and the Baltics"
-    },
-    "countryiso3code": "CEB",
-    "date": "2000",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2024",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2023",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2022",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2021",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2020",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2019",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2018",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2017",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2016",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2015",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2014",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2013",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2012",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2011",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2010",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2009",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2008",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2007",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2006",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
+    "countryiso3code": "CHN",
     "date": "2005",
-    "value": null,
+    "value": 41.6107437021342,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -2325,380 +101,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "EAR",
-    "date": "2004",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2003",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2002",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2001",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "V2",
-      "value": "Early-demographic dividend"
-    },
-    "countryiso3code": "EAR",
-    "date": "2000",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2024",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2023",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2022",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2021",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2020",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2019",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2018",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2017",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2016",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2015",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2014",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2013",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2012",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2011",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2010",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2009",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2008",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2007",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
+    "countryiso3code": "CHN",
     "date": "2006",
-    "value": null,
+    "value": 41.2949432058537,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -2709,380 +117,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "EAS",
-    "date": "2005",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2004",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2003",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2002",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2001",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z4",
-      "value": "East Asia & Pacific"
-    },
-    "countryiso3code": "EAS",
-    "date": "2000",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2024",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2023",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2022",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2021",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2020",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2019",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2018",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2017",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2016",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2015",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2014",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2013",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2012",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2011",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2010",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2009",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2008",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
+    "countryiso3code": "CHN",
     "date": "2007",
-    "value": null,
+    "value": 40.6961113783077,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -3093,380 +133,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "EAP",
-    "date": "2006",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2005",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2004",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2003",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2002",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2001",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "4E",
-      "value": "East Asia & Pacific (excluding high income)"
-    },
-    "countryiso3code": "EAP",
-    "date": "2000",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2024",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2023",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2022",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2021",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2020",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2019",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2018",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2017",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2016",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2015",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2014",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2013",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2012",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2011",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2010",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2009",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
+    "countryiso3code": "CHN",
     "date": "2008",
-    "value": null,
+    "value": 41.3830969141648,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -3477,380 +149,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "TEA",
-    "date": "2007",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2006",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2005",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2004",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2003",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2002",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2001",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "T4",
-      "value": "East Asia & Pacific (IDA & IBRD countries)"
-    },
-    "countryiso3code": "TEA",
-    "date": "2000",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "XC",
-      "value": "Euro area"
-    },
-    "countryiso3code": "EMU",
-    "date": "2024",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "XC",
-      "value": "Euro area"
-    },
-    "countryiso3code": "EMU",
-    "date": "2023",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "XC",
-      "value": "Euro area"
-    },
-    "countryiso3code": "EMU",
-    "date": "2022",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "XC",
-      "value": "Euro area"
-    },
-    "countryiso3code": "EMU",
-    "date": "2021",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "XC",
-      "value": "Euro area"
-    },
-    "countryiso3code": "EMU",
-    "date": "2020",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "XC",
-      "value": "Euro area"
-    },
-    "countryiso3code": "EMU",
-    "date": "2019",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "XC",
-      "value": "Euro area"
-    },
-    "countryiso3code": "EMU",
-    "date": "2018",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "XC",
-      "value": "Euro area"
-    },
-    "countryiso3code": "EMU",
-    "date": "2017",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "XC",
-      "value": "Euro area"
-    },
-    "countryiso3code": "EMU",
-    "date": "2016",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "XC",
-      "value": "Euro area"
-    },
-    "countryiso3code": "EMU",
-    "date": "2015",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "XC",
-      "value": "Euro area"
-    },
-    "countryiso3code": "EMU",
-    "date": "2014",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "XC",
-      "value": "Euro area"
-    },
-    "countryiso3code": "EMU",
-    "date": "2013",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "XC",
-      "value": "Euro area"
-    },
-    "countryiso3code": "EMU",
-    "date": "2012",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "XC",
-      "value": "Euro area"
-    },
-    "countryiso3code": "EMU",
-    "date": "2011",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "XC",
-      "value": "Euro area"
-    },
-    "countryiso3code": "EMU",
-    "date": "2010",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "XC",
-      "value": "Euro area"
-    },
-    "countryiso3code": "EMU",
+    "countryiso3code": "CHN",
     "date": "2009",
-    "value": null,
+    "value": 41.3830969146874,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -3861,12 +165,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "XC",
-      "value": "Euro area"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "EMU",
-    "date": "2008",
-    "value": null,
+    "countryiso3code": "CHN",
+    "date": "2010",
+    "value": 41.3830969145511,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -3877,12 +181,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "XC",
-      "value": "Euro area"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "EMU",
-    "date": "2007",
-    "value": null,
+    "countryiso3code": "CHN",
+    "date": "2011",
+    "value": 41.4512685209591,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -3893,12 +197,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "XC",
-      "value": "Euro area"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "EMU",
-    "date": "2006",
-    "value": null,
+    "countryiso3code": "CHN",
+    "date": "2012",
+    "value": 41.4512685203049,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -3909,12 +213,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "XC",
-      "value": "Euro area"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "EMU",
-    "date": "2005",
-    "value": null,
+    "countryiso3code": "CHN",
+    "date": "2013",
+    "value": 41.4512685209806,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -3925,12 +229,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "XC",
-      "value": "Euro area"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "EMU",
-    "date": "2004",
-    "value": null,
+    "countryiso3code": "CHN",
+    "date": "2014",
+    "value": 41.4512685204961,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -3941,12 +245,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "XC",
-      "value": "Euro area"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "EMU",
-    "date": "2003",
-    "value": null,
+    "countryiso3code": "CHN",
+    "date": "2015",
+    "value": 41.4512685200766,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -3957,12 +261,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "XC",
-      "value": "Euro area"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "EMU",
-    "date": "2002",
-    "value": null,
+    "countryiso3code": "CHN",
+    "date": "2016",
+    "value": 41.4512685204304,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -3973,12 +277,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "XC",
-      "value": "Euro area"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "EMU",
-    "date": "2001",
-    "value": null,
+    "countryiso3code": "CHN",
+    "date": "2017",
+    "value": 41.451268520095,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -3989,12 +293,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "XC",
-      "value": "Euro area"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "EMU",
-    "date": "2000",
-    "value": null,
+    "countryiso3code": "CHN",
+    "date": "2018",
+    "value": 41.4512685204808,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -4005,12 +309,12 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "Z7",
-      "value": "Europe & Central Asia"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "ECS",
-    "date": "2024",
-    "value": null,
+    "countryiso3code": "CHN",
+    "date": "2019",
+    "value": 41.4512685203911,
     "unit": "",
     "obs_status": "",
     "decimal": 0
@@ -4021,60 +325,1676 @@
       "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
     },
     "country": {
-      "id": "Z7",
-      "value": "Europe & Central Asia"
+      "id": "CN",
+      "value": "China"
     },
-    "countryiso3code": "ECS",
-    "date": "2023",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z7",
-      "value": "Europe & Central Asia"
-    },
-    "countryiso3code": "ECS",
-    "date": "2022",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z7",
-      "value": "Europe & Central Asia"
-    },
-    "countryiso3code": "ECS",
-    "date": "2021",
-    "value": null,
-    "unit": "",
-    "obs_status": "",
-    "decimal": 0
-  },
-  {
-    "indicator": {
-      "id": "NV.MNF.TECH.ZS.UN",
-      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
-    },
-    "country": {
-      "id": "Z7",
-      "value": "Europe & Central Asia"
-    },
-    "countryiso3code": "ECS",
+    "countryiso3code": "CHN",
     "date": "2020",
-    "value": null,
+    "value": 41.45126852033,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2021",
+    "value": 41.4512685203255,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2022",
+    "value": 41.451268520329,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2023",
+    "value": 41.4512685203268,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "CN",
+      "value": "China"
+    },
+    "countryiso3code": "CHN",
+    "date": "2024",
+    "value": 41.451268520328,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2000",
+    "value": 51.4581518583043,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2001",
+    "value": 50.1195882677615,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2002",
+    "value": 52.0054601063284,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2003",
+    "value": 53.0584310902473,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2004",
+    "value": 53.387325608891,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2005",
+    "value": 53.9407582022646,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2006",
+    "value": 54.8345712984224,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2007",
+    "value": 55.402332710418,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2008",
+    "value": 53.7964862909858,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2009",
+    "value": 51.7148808039326,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2010",
+    "value": 53.6952077324694,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2011",
+    "value": 54.4782314262621,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2012",
+    "value": 55.0050246411578,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2013",
+    "value": 55.3372312170038,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2014",
+    "value": 56.2087031253911,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2015",
+    "value": 56.7707415600491,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2016",
+    "value": 56.5702316735256,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2017",
+    "value": 56.9058772294467,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2018",
+    "value": 57.2205059773802,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2019",
+    "value": 56.063824051762,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2020",
+    "value": 54.6719925485767,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2021",
+    "value": 55.4386565602577,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2022",
+    "value": 57.8202359530052,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2023",
+    "value": 58.1971195904587,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "JP",
+      "value": "Japan"
+    },
+    "countryiso3code": "JPN",
+    "date": "2024",
+    "value": 58.1971190657027,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2000",
+    "value": 55.682755540567,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2001",
+    "value": 51.8678277487808,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2002",
+    "value": 53.3895157363004,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2003",
+    "value": 54.0280432649647,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2004",
+    "value": 54.8008374632285,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2005",
+    "value": 54.1447538787633,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2006",
+    "value": 55.1175929177818,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2007",
+    "value": 55.1279009531188,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2008",
+    "value": 52.9169226631754,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2009",
+    "value": 55.3138334906952,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2010",
+    "value": 61.2256222243072,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2011",
+    "value": 58.3914882050646,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2012",
+    "value": 59.3803622471837,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2013",
+    "value": 60.0621988949184,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2014",
+    "value": 59.7844131119989,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2015",
+    "value": 60.3488208763321,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2016",
+    "value": 59.8384922458745,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2017",
+    "value": 61.4677865821108,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2018",
+    "value": 62.1293858486919,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2019",
+    "value": 61.4652011933441,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2020",
+    "value": 62.9189280633333,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2021",
+    "value": 64.1412055402488,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2022",
+    "value": 61.625512300164,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2023",
+    "value": 59.4772386484482,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2024",
+    "value": 61.2061357205578,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2000",
+    "value": 37.8626687581967,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2001",
+    "value": 37.8626687585131,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2002",
+    "value": 41.9554789615166,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2003",
+    "value": 42.0332970538406,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2004",
+    "value": 42.0332970553835,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2005",
+    "value": 46.2675712538194,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2006",
+    "value": 46.1568711478369,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2007",
+    "value": 46.267571254354,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2008",
+    "value": 46.2675712547148,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2009",
+    "value": 43.84136392385,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2010",
+    "value": 43.8413639244794,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2011",
+    "value": 40.2419060107947,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2012",
+    "value": 40.7085043751934,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2013",
+    "value": 40.7085043765886,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2014",
+    "value": 41.3556749808981,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2015",
+    "value": 41.3556749797105,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2016",
+    "value": 40.1269128710307,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2017",
+    "value": 41.3556749803306,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2018",
+    "value": 41.3556749803267,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2019",
+    "value": 33.7103477968278,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2020",
+    "value": 33.7103477967901,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2021",
+    "value": 33.8074928743962,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2022",
+    "value": 33.7103477968521,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2023",
+    "value": 33.7103477968207,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "TH",
+      "value": "Thailand"
+    },
+    "countryiso3code": "THA",
+    "date": "2024",
+    "value": 33.7103477968175,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2000",
+    "value": 21.8580428729673,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2001",
+    "value": 21.8580428728102,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2002",
+    "value": 21.8580428728774,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2003",
+    "value": 21.8580428725222,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2004",
+    "value": 24.0416919196658,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2005",
+    "value": 24.0416919191357,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2006",
+    "value": 22.6528512004247,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2007",
+    "value": 23.153521645567,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2008",
+    "value": 22.4658554678733,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2009",
+    "value": 23.5397044741207,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2010",
+    "value": 23.3546498125897,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2011",
+    "value": 19.0840367848217,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2012",
+    "value": 23.2228500681187,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2013",
+    "value": 29.7727293462114,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2014",
+    "value": 38.508031295158,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2015",
+    "value": 36.8496268759116,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2016",
+    "value": 37.3528790761158,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2017",
+    "value": 40.0830740439537,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2018",
+    "value": 38.5098248523289,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2019",
+    "value": 37.8438782636639,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2020",
+    "value": 39.6100564323312,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2021",
+    "value": 38.4571318716276,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2022",
+    "value": 38.2591015051531,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2023",
+    "value": 39.4133729609859,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 0
+  },
+  {
+    "indicator": {
+      "id": "NV.MNF.TECH.ZS.UN",
+      "value": "Medium and high-tech manufacturing value added (% manufacturing value added)"
+    },
+    "country": {
+      "id": "VN",
+      "value": "Viet Nam"
+    },
+    "countryiso3code": "VNM",
+    "date": "2024",
+    "value": 39.7669736482972,
     "unit": "",
     "obs_status": "",
     "decimal": 0
