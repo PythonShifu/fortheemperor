@@ -1,7 +1,7 @@
-# Phan cong cong viec Nhom 34 (MTH10605)
+# Phân công công việc — Nhóm 34 (MTH10605 · Lớp 24KDL)
 
-| MSSV | Ho va ten | Mo-dun / Lop / Dau viec phu trach | So commit (cap nhat tu `git shortlog -sn`) |
+| MSSV | Họ tên | Các mô-đun và lớp phụ trách | Số commit |
 | :--- | :--- | :--- | :---: |
-| 22110117 | Minh | `cau_hinh.yaml`, `cau_hinh.py` (`CauHinhDuAn`), `lop_co_so.py` (`BoNapDuLieu`, ngoai le goc), `chay.py`, `README.md`, `PHAN_CONG.md`, dong bo tich hop toan du an | Cap nhat sau khi merge |
-| 24280083 | Mon | `nap.py` (`BoNapApiWorldBank`, `BoNapCsvKhuVuc`, `BoHopNhatDuLieu`, `BoQuanLyNap`), `lam_sach.py` (`BoChuanHoaDuLieu`, `BoLamSach`, `BoThongKeLamSach`), `__init__.py`, `tu_dien_du_lieu.md`, `test_nap.py`, `test_lam_sach.py`, kiem dinh Phu luc A | Cap nhat sau khi merge |
-| 24280052 | Le Tien Binh | Khoi tao kho Git & `.gitignore`, `1.0-khao-sat-ban-dau.ipynb`, `phan_tich.py` (`CauHinhPhanTich`, `BoPhanTichToanCau`), `bieu_do.py` (`BoVeBieuDo`), `test_phan_tich.py`, `test_bieu_do.py`, `BAO_CAO.pdf`, `SLIDE.pdf` | Cap nhat sau khi merge |
+| `22110117` | Minh (`PhanAIOS`) | `cau_hinh.yaml`, `cau_hinh.py` (`CauHinhDuAn`, `LoiCauHinhError`), `lop_co_so.py` (`BoNapDuLieu`, ngoại lệ gốc), `chay.py`, `tests/test_nap.py`, `README.md`, `PHAN_CONG.md`, đồng bộ tích hợp | 16 |
+| `24280083` | Mon (`mon`) | `nap.py` (`BoNapApiWorldBank`, `BoNapCsvKhuVuc`, `BoHopNhatDuLieu`, `BoQuanLyNap`), `lam_sach.py` (`BoChuanHoaDuLieu`, `BoLamSach`, `BoThongKeLamSach`), `__init__.py`, `tu_dien_du_lieu.md`, `tests/test_nap.py`, `tests/test_lam_sach.py` | 10 |
+| `24280052` | Lê Tiến Bình (`TienBinh3012`) | Khởi tạo kho & `.gitignore`, `1.0-khao-sat-ban-dau.ipynb`, `phan_tich.py` (`CauHinhPhanTich`, `BoPhanTichToanCau`), `bieu_do.py` (`BoVeBieuDo`), `tests/test_phan_tich.py`, `tests/test_bieu_do.py`, `BAO_CAO.pdf`, `SLIDE.pdf` | 25 |

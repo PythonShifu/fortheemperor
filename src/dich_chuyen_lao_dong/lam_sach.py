@@ -9,7 +9,8 @@ import time
 import pandas as pd
 
 from .lop_co_so import LoiDuLieuError
-
+from pathlib import Path
+from .cau_hinh import CauHinhDuAn, LoiCauHinhError
 logger = logging.getLogger(__name__)
 
 CAC_CHI_SO: list[str] = ["dich_vu", "cn_che_tao", "tang_truong_gdp"]
@@ -47,7 +48,19 @@ GIA_TRI_RONG: set[str] = {
 
 NAM_BAT_DAU = 2000
 NAM_KET_THUC = 2024
-
+def _doc_khoang_nam() -> tuple[int, int]:
+    """Doc nam_bat_dau va nam_ket_thuc tu cau_hinh.yaml (mac dinh 2000-2024)."""
+    tep = Path("cau_hinh.yaml")
+    if tep.is_file():
+        try:
+            wb = CauHinhDuAn(tep).nguon_du_lieu.get("world_bank", {})
+            return (
+                int(wb.get("nam_bat_dau", NAM_BAT_DAU)),
+                int(wb.get("nam_ket_thuc", NAM_KET_THUC)),
+            )
+        except (LoiCauHinhError, TypeError, ValueError):
+            pass
+    return NAM_BAT_DAU, NAM_KET_THUC
 
 class LoiLamSach(LoiDuLieuError):
     """Ngoai le phat sinh trong qua trinh lam sach du lieu."""
@@ -236,12 +249,11 @@ class BoLamSach:
                 cot=cot_toan_thieu,
             )
 
-        # 4. Loai dong thieu khoa (ma_quoc_gia, nam) va nam ngoai 2000-2024
+        # 4. Loai dong thieu khoa (ma_quoc_gia, nam) va nam ngoai khoang cau hinh
         truoc_khoa = len(bang)
         bang = bang.dropna(subset=["ma_quoc_gia", "nam"])
-        bang = bang[
-            (bang["nam"] >= NAM_BAT_DAU) & (bang["nam"] <= NAM_KET_THUC)
-        ]
+        nam_dau, nam_cuoi = _doc_khoang_nam()
+        bang = bang[(bang["nam"] >= nam_dau) & (bang["nam"] <= nam_cuoi)]
         so_loai_khoa = truoc_khoa - len(bang)
 
         # 5. Loai cac ma vung tong hop World Bank (khong khop danh muc ISO-3166)
