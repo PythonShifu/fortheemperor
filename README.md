@@ -29,3 +29,4 @@ Trong giai đoạn 2000–2024 trên toàn cầu, tỷ trọng giá trị gia t�
 - Nội dung: Mã quốc gia ISO-3, châu lục và tiểu vùng.
 - Đường dẫn: https://raw.githubusercontent.com/lukes/ISO-3166-Countries-with-Regional-Codes/master/all/all.csv
 - Giấy phép CC BY-SA 4.0.
+Nội dung và dữ liệu trong dự án này được cấp phép theo giấy phép CC BY-SA 4.0. Vui lòng ghi nguồn và chia sẻ lại các bản cập nhật theo cùng điều khoản.
