@@ -150,6 +150,8 @@ class CauHinhPhanTich:
         nguong_cao: float = 60.0,
         quoc_gia_muc_tieu: str = "VNM",
         tieu_vung_doi_chieu: tuple[str, ...] = TIEU_VUNG_DOI_CHIEU,
+        nam_bat_dau: int = 2000,
+        nam_ket_thuc: int = 2024,
     ) -> None:
         self.cot_nhom_chinh = cot_nhom_chinh
         self.cot_chi_so_chinh = cot_chi_so_chinh
@@ -158,6 +160,8 @@ class CauHinhPhanTich:
         self.nguong_cao = float(nguong_cao)
         self.quoc_gia_muc_tieu = str(quoc_gia_muc_tieu)
         self.tieu_vung_doi_chieu = tuple(tieu_vung_doi_chieu)
+        self.nam_bat_dau = int(nam_bat_dau)
+        self.nam_ket_thuc = int(nam_ket_thuc)
 
     @classmethod
     def tu_tep_yaml(
@@ -182,6 +186,9 @@ class CauHinhPhanTich:
         nguong_thap = float(nguong[1]) if len(nguong) >= 3 else 40.0
         nguong_cao = float(nguong[2]) if len(nguong) >= 3 else 60.0
         vung_raw = muc_pt.get("tieu_vung_doi_chieu", TIEU_VUNG_DOI_CHIEU)
+        wb = noi_dung.get("nguon_du_lieu", {}).get("world_bank", {})
+        nam_dau = int(wb.get("nam_bat_dau", 2000))
+        nam_cuoi = int(wb.get("nam_ket_thuc", 2024))
         if isinstance(vung_raw, str):
             vung = (vung_raw, "Eastern Asia")
         else:
@@ -189,6 +196,8 @@ class CauHinhPhanTich:
 
         return cls(
             cot_nhom_chinh=muc_pt.get("cot_nhom_chinh"),
+            nam_bat_dau=nam_dau,
+            nam_ket_thuc=nam_cuoi,
             cot_chi_so_chinh=muc_pt.get("cot_chi_so_chinh"),
             so_chu_so_lam_tron=int(muc_pt.get("so_chu_so_lam_tron", 2)),
             nguong_thap=nguong_thap,
@@ -377,7 +386,7 @@ class BoPhanTichToanCau:
                     "Cot 'nam' phai co nam nguyen tren moi dong.",
                     cot=COT_NAM,
                 )
-            if not 2000 <= int(nam) <= 2024:
+            if not self.cau_hinh.nam_bat_dau <= int(nam) <= self.cau_hinh.nam_ket_thuc:
                 continue
 
             nam_int = int(nam)
