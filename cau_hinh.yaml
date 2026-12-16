@@ -1,1 +1,111 @@
 # moi duong dan va tham so, khong ghi trong ma
+nhom: "Nhom_34"
+ma_lop: "MTH10605"
+thanh_vien:
+  - "22110117 - Minh"
+  - "24280083 - Mon"
+  - "24280052 - Binh"
+
+cau_hoi: >
+  Trong giai doan 2000-2024 tren toan cau, ty trong gia tri gia tang cong nghiep che tao
+  cong nghe trung binh - cao (% tong nganh che tao) va toc do tang truong GDP binh quan
+  dau nguoi (%/nam) thay doi va chenh lech ra sao giua ba nhom quoc gia theo ty trong
+  lao dong dich vu (thap < 40%, trung binh 40-60% va cao > 60%), va Viet Nam dang o vi
+  tri nao khi doi chieu voi cac quoc gia Dong Nam A va Dong A?
+
+seed: 42
+
+duong_dan:
+  thu_muc_raw: "data/raw"
+  thu_muc_external: "data/external"
+  thu_muc_interim: "data/interim"
+  thu_muc_processed: "data/processed"
+  tep_trung_gian: "data/interim/du_lieu_api_tho.csv"
+  tep_du_lieu_sach: "data/processed/du_lieu_sach.csv"
+  thu_muc_ket_qua: "ket_qua"
+  thu_muc_hinh: "ket_qua/hinh"
+  thu_muc_bang: "ket_qua/bang"
+  tep_nhat_ky: "ket_qua/nhat_ky.log"
+  tep_tom_tat: "ket_qua/tom_tat.json"
+
+nguon_du_lieu:
+  world_bank:
+    ten: "World Bank Open Data REST API v2"
+    url_goc: "https://api.worldbank.org/v2/country/all/indicator"
+    giay_phep: "CC BY 4.0"
+    lien_ket_giay_phep: "https://datacatalog.worldbank.org/public-licenses"
+    nam_bat_dau: 2000
+    nam_ket_thuc: 2024
+    per_page: 1000
+    timeout_giay: 60
+    so_lan_thu_lai: 4
+    chi_so:
+      dich_vu: "SL.SRV.EMPL.ZS"
+      cn_che_tao: "NV.MNF.TECH.ZS.UN"
+      tang_truong_gdp: "NY.GDP.PCAP.KD.ZG"
+  iso_3166:
+    ten: "Danh muc Quoc gia va Phan vung dia ly ISO-3166"
+    url: >-
+      https://raw.githubusercontent.com/lukes/ISO-3166-Countries-with-Regional-Codes/master/all/all.csv
+    tep_cuc_bo: "data/external/quoc_gia_khu_vuc.csv"
+    giay_phep: "CC BY-SA 4.0"
+    lien_ket_giay_phep: "https://creativecommons.org/licenses/by-sa/4.0/"
+
+cot_chuan:
+  khoa_ghep_api:
+    - "ma_quoc_gia"
+    - "nam"
+  khoa_ghep_iso: "ma_quoc_gia"
+  cot_thoi_gian: "ngay_moc"
+  cot_chi_so:
+    - "dich_vu"
+    - "cn_che_tao"
+    - "tang_truong_gdp"
+  cot_phan_vung:
+    - "ten_quoc_gia"
+    - "chau_luc"
+    - "tieu_vung"
+  cot_nhom_dich_vu: "nhom_dich_vu"
+  anh_xa_iso:
+    alpha-3: "ma_quoc_gia"
+    name: "ten_quoc_gia"
+    region: "chau_luc"
+    sub-region: "tieu_vung"
+
+lam_sach:
+  loc_khoa_rong: true
+  loai_trung_khoa: true
+  giu_nan_cuc_bo: true
+  nguong_do_phu_quoc_gia: 80.0
+
+phan_tich:
+  nguong_dich_vu:
+    - 0.0
+    - 40.0
+    - 60.0
+    - 100.0
+  nhan_nhom_dich_vu:
+    - "Thap (<40%)"
+    - "Trung binh (40-60%)"
+    - "Cao (>60%)"
+  quoc_gia_muc_tieu: "VNM"
+  tieu_vung_doi_chieu: "South-eastern Asia"
+  quoc_gia_dong_a_doi_chieu:
+    - "CHN"
+    - "KOR"
+    - "JPN"
+  nam_moc_viet_nam:
+    - 2000
+    - 2005
+    - 2010
+    - 2015
+    - 2020
+    - 2023
+    - 2024
+
+bieu_do:
+  dpi: 180
+  ten_tep_hinh:
+    - "01_so_sanh_3_bac_dich_vu.png"
+    - "02_phan_bo_toan_cau_viet_nam.png"
+    - "03_quy_dao_viet_nam_khu_vuc.png"
