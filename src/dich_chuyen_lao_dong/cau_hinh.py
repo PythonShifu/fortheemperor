@@ -1,4 +1,3 @@
-
 """Mo-dun doc va kiem tra tinh hop le cua tep cau hinh YAML cho du an."""
 
 from __future__ import annotations

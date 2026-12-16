@@ -125,33 +125,18 @@ class BoNapDuLieu(ABC):
 
     @property
     def duong_dan(self) -> Path:
-        """Tra ve doi tuong Path cua tep du lieu hoac bo dem cuc bo.
-
-        Tham so:
-            Khong nhan tham so bo sung.
-
-        Tra ve:
-            Doi tuong Path cua nguon du lieu.
-
-        Ngoai le:
-            Khong phat sinh ngoai le.
-        """
+        """Tra ve doi tuong Path cua tep du lieu hoac bo dem cuc bo."""
         return self._duong_dan
 
     @property
     def ten_nguon(self) -> str:
-        """Tra ve ten mo ta cua nguon du lieu.
-
-        Tham so:
-            Khong nhan tham so bo sung.
-
-        Tra ve:
-            Chuoi ten nguon du lieu.
-
-        Ngoai le:
-            Khong phat sinh ngoai le.
-        """
+        """Tra ve ten mo ta cua nguon du lieu."""
         return self._ten_nguon
+
+    @property
+    def co_cache(self) -> bool:
+        """Kiem tra tep bo dem cuc bo da ton tai va co kich thuoc > 0."""
+        return self._duong_dan.is_file() and self._duong_dan.stat().st_size > 0
 
     @abstractmethod
     def nap(self) -> pd.DataFrame:
@@ -192,31 +177,11 @@ class BoNapDuLieu(ABC):
             raise ThieuCotError(tep=tep, cot=cot_thieu)
 
     def __len__(self) -> int:
-        """Tra ve so dong da nap trong lan goi nap() gan nhat.
-
-        Tham so:
-            Khong nhan tham so bo sung.
-
-        Tra ve:
-            So nguyen khong am bieu thi so dong da nap.
-
-        Ngoai le:
-            Khong phat sinh ngoai le.
-        """
+        """Tra ve so dong da nap trong lan goi nap() gan nhat."""
         return self._so_dong_cuoi
 
     def __repr__(self) -> str:
-        """Tra ve chuoi bieu dien doi tuong bo nap phuc vu ghi nhat ky.
-
-        Tham so:
-            Khong nhan tham so bo sung.
-
-        Tra ve:
-            Chuoi mo ta ten lop, nguon, duong dan va so dong da nap.
-
-        Ngoai le:
-            Khong phat sinh ngoai le.
-        """
+        """Tra ve chuoi bieu dien doi tuong bo nap phuc vu ghi nhat ky."""
         return (
             f"{self.__class__.__name__}("
             f"ten_nguon={self._ten_nguon!r}, "
