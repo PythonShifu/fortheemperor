@@ -1,0 +1,62 @@
+{
+  "nhom": "Nhom_34",
+  "thanh_vien": [
+    "22110117 - Minh",
+    "24280083 - Mon",
+    "24280052 - Binh"
+  ],
+  "cau_hoi": "Trong giai doan 2000-2024 tren toan cau, ty trong gia tri gia tang cong nghiep che tao cong nghe trung binh - cao (% tong nganh che tao) va toc do tang truong GDP binh quan dau nguoi (%/nam) thay doi va chenh lech ra sao giua ba nhom quoc gia theo ty trong lao dong dich vu (thap < 40%, trung binh 40-60% va cao > 60%), va Viet Nam dang o vi tri nao khi doi chieu voi cac quoc gia Dong Nam A va Dong A?",
+  "nguon_du_lieu": [
+    {
+      "ten": "World Bank Open Data REST API v2",
+      "loai": "api",
+      "duong_dan": "https://api.worldbank.org/v2/country/all/indicator"
+    },
+    {
+      "ten": "Danh muc Quoc gia va Phan vung dia ly ISO-3166",
+      "loai": "csv",
+      "duong_dan": "https://raw.githubusercontent.com/lukes/ISO-3166-Countries-with-Regional-Codes/master/all/all.csv"
+    }
+  ],
+  "so_dong_tho": 6525,
+  "so_dong_sach": 5243,
+  "thong_ke_lam_sach": {
+    "gia_tri_thieu": 6019,
+    "ban_ghi_trung": 0,
+    "kieu_sai": 0,
+    "danh_muc_chuan_hoa": 0
+  },
+  "ket_qua": {
+    "so_ban_ghi_phan_tich": 5243,
+    "nam_phan_tich_moi_nhat": 2024,
+    "che_tao_tb_thap_2024": 15.38,
+    "gdp_tb_thap_2024": 2.14,
+    "che_tao_tb_trung_binh_2024": 17.57,
+    "gdp_tb_trung_binh_2024": 3.18,
+    "che_tao_tb_cao_2024": 32.68,
+    "gdp_tb_cao_2024": 1.3,
+    "chenh_lech_che_tao_cao_thap_2024": 17.3,
+    "vn_dich_vu_2024": 39.81,
+    "vn_cn_che_tao_2024": 39.77,
+    "vn_tang_truong_gdp_2024": 6.37,
+    "vn_chenh_lech_che_tao_dong_a_2024": 4.29,
+    "vn_chenh_lech_gdp_dong_a_2024": 2.97,
+    "vn_chenh_lech_che_tao_dong_nam_a_2024": 4.57,
+    "vn_chenh_lech_gdp_dong_nam_a_2024": 4.57,
+    "ket_luan_ngan": "Nhom dich vu cao giu ham luong che tao cong nghe vuot troi; Viet Nam dat tang truong GDP/nguoi va che tao vuot muc trung binh khu vuc."
+  },
+  "hinh": [
+    "ket_qua/hinh/01_che_tao_theo_nhom.png",
+    "ket_qua/hinh/02_tang_truong_gdp_theo_nhom.png",
+    "ket_qua/hinh/03_doi_chieu_viet_nam.png"
+  ],
+  "bang": [
+    "ket_qua/bang/01_theo_nam_va_nhom.csv",
+    "ket_qua/bang/02_chenh_lech_nhom_theo_nam.csv",
+    "ket_qua/bang/03_doi_chieu_viet_nam.csv",
+    "ket_qua/bang/04_tong_hop_theo_tieu_vung.csv"
+  ],
+  "seed": 42,
+  "phien_ban_python": "3.14.3",
+  "thoi_gian_chay_giay": 1.659
+}
