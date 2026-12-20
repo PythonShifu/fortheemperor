@@ -1,0 +1,57 @@
+2026-12-16 21:14:34,750 | INFO | Khoi dong chay.py | giai_doan=tat-ca | cau_hinh=cau_hinh.yaml | seed=42
+2026-12-16 21:14:34,758 | INFO | Bat dau kiem tra va tai cac nguon du lieu
+2026-12-16 21:14:34,758 | INFO | Su dung cache World Bank: D:\Github\fortheemperor\data\raw\SL.SRV.EMPL.ZS.json
+2026-12-16 21:14:34,758 | INFO | Su dung cache World Bank: D:\Github\fortheemperor\data\raw\NV.MNF.TECH.ZS.UN.json
+2026-12-16 21:14:34,758 | INFO | Su dung cache World Bank: D:\Github\fortheemperor\data\raw\NY.GDP.PCAP.KD.ZG.json
+2026-12-16 21:14:34,758 | INFO | Su dung cache ISO: D:\Github\fortheemperor\data\external\quoc_gia_khu_vuc.csv
+2026-12-16 21:14:34,758 | INFO | Bat dau doc cache va hop nhat 4 bang du lieu
+2026-12-16 21:14:34,879 | INFO | SL.SRV.EMPL.ZS.json: vao 6650 dong, ra 6525 dong, loai 125 dong (thieu khoa: 125, trung: 0)
+2026-12-16 21:14:34,984 | INFO | NV.MNF.TECH.ZS.UN.json: vao 6650 dong, ra 6525 dong, loai 125 dong (thieu khoa: 125, trung: 0)
+2026-12-16 21:14:35,088 | INFO | NY.GDP.PCAP.KD.ZG.json: vao 6650 dong, ra 6525 dong, loai 125 dong (thieu khoa: 125, trung: 0)
+2026-12-16 21:14:35,125 | INFO | Bang ISO-3166: vao 249 dong, ra 249 dong, thieu khoa: 0, trung: 0
+2026-12-16 21:14:35,136 | INFO | Hop nhat hoan tat: 6525 dong
+2026-12-16 21:14:35,173 | INFO | Hoan tat giai doan nap: 6525 dong -> data/interim/du_lieu_api_tho.csv
+2026-12-16 21:14:35,182 | INFO | Bat dau lam sach: 6525 dong, 8 cot.
+2026-12-16 21:14:35,293 | INFO | Hoan tat lam sach: 6525 -> 5243 dong (thieu khoa: 0, ma vung: 1150, thieu ca 3 chi so: 132, trung: 0, thoi gian: 0.1221s)
+2026-12-16 21:14:35,335 | INFO | Hoan tat giai doan lam-sach: 6525 -> 5243 dong | thong_ke={'gia_tri_thieu': 6019, 'ban_ghi_trung': 0, 'kieu_sai': 0, 'danh_muc_chuan_hoa': 0} -> data/processed/du_lieu_sach.csv
+2026-12-16 21:14:35,591 | INFO | Hoan tat giai doan phan-tich: xuat 4 bang CSV vao ket_qua/bang
+2026-12-16 21:14:36,636 | INFO | Hoan tat giai doan bieu-do: xuat 3 hinh PNG vao ket_qua/hinh
+2026-12-16 21:14:36,638 | INFO | Hoan tat giai_doan=tat-ca trong 1.893 giay
+2026-12-20 21:05:53,172 | INFO | Khoi dong chay.py | giai_doan=tat-ca | cau_hinh=cau_hinh.yaml | seed=42
+2026-12-20 21:05:53,173 | INFO | Bat dau kiem tra va tai cac nguon du lieu
+2026-12-20 21:05:53,173 | INFO | Su dung cache World Bank: D:\Github\fortheemperor\data\raw\SL.SRV.EMPL.ZS.json
+2026-12-20 21:05:53,173 | INFO | Su dung cache World Bank: D:\Github\fortheemperor\data\raw\NV.MNF.TECH.ZS.UN.json
+2026-12-20 21:05:53,173 | INFO | Su dung cache World Bank: D:\Github\fortheemperor\data\raw\NY.GDP.PCAP.KD.ZG.json
+2026-12-20 21:05:53,174 | INFO | Su dung cache ISO: D:\Github\fortheemperor\data\external\quoc_gia_khu_vuc.csv
+2026-12-20 21:05:53,174 | INFO | Bat dau doc cache va hop nhat 4 bang du lieu
+2026-12-20 21:05:53,285 | INFO | SL.SRV.EMPL.ZS.json: vao 6650 dong, ra 6525 dong, loai 125 dong (thieu khoa: 125, trung: 0)
+2026-12-20 21:05:53,386 | INFO | NV.MNF.TECH.ZS.UN.json: vao 6650 dong, ra 6525 dong, loai 125 dong (thieu khoa: 125, trung: 0)
+2026-12-20 21:05:53,496 | INFO | NY.GDP.PCAP.KD.ZG.json: vao 6650 dong, ra 6525 dong, loai 125 dong (thieu khoa: 125, trung: 0)
+2026-12-20 21:05:53,518 | INFO | Bang ISO-3166: vao 249 dong, ra 249 dong, thieu khoa: 0, trung: 0
+2026-12-20 21:05:53,525 | INFO | Hop nhat hoan tat: 6525 dong
+2026-12-20 21:05:53,563 | INFO | Hoan tat giai doan nap: 6525 dong -> data/interim/du_lieu_api_tho.csv
+2026-12-20 21:05:53,563 | INFO | Bat dau lam sach: 6525 dong, 8 cot.
+2026-12-20 21:05:53,676 | INFO | Hoan tat lam sach: 6525 -> 5243 dong (thieu khoa: 0, ma vung: 1150, thieu ca 3 chi so: 132, trung: 0, thoi gian: 0.1122s)
+2026-12-20 21:05:53,703 | INFO | Hoan tat giai doan lam-sach: 6525 -> 5243 dong | thong_ke={'gia_tri_thieu': 6019, 'ban_ghi_trung': 0, 'kieu_sai': 0, 'danh_muc_chuan_hoa': 0} -> data/processed/du_lieu_sach.csv
+2026-12-20 21:05:53,903 | INFO | Hoan tat giai doan phan-tich: xuat 4 bang CSV vao ket_qua/bang
+2026-12-20 21:05:54,951 | INFO | Hoan tat giai doan bieu-do: xuat 3 hinh PNG vao ket_qua/hinh
+2026-12-20 21:05:54,952 | INFO | Hoan tat giai_doan=tat-ca trong 1.799 giay
+2026-12-20 21:06:20,757 | INFO | Khoi dong chay.py | giai_doan=tat-ca | cau_hinh=cau_hinh.yaml | seed=42
+2026-12-20 21:06:20,758 | INFO | Bat dau kiem tra va tai cac nguon du lieu
+2026-12-20 21:06:20,758 | INFO | Su dung cache World Bank: D:\Github\fortheemperor\data\raw\SL.SRV.EMPL.ZS.json
+2026-12-20 21:06:20,758 | INFO | Su dung cache World Bank: D:\Github\fortheemperor\data\raw\NV.MNF.TECH.ZS.UN.json
+2026-12-20 21:06:20,758 | INFO | Su dung cache World Bank: D:\Github\fortheemperor\data\raw\NY.GDP.PCAP.KD.ZG.json
+2026-12-20 21:06:20,759 | INFO | Su dung cache ISO: D:\Github\fortheemperor\data\external\quoc_gia_khu_vuc.csv
+2026-12-20 21:06:20,759 | INFO | Bat dau doc cache va hop nhat 4 bang du lieu
+2026-12-20 21:06:20,851 | INFO | SL.SRV.EMPL.ZS.json: vao 6650 dong, ra 6525 dong, loai 125 dong (thieu khoa: 125, trung: 0)
+2026-12-20 21:06:20,948 | INFO | NV.MNF.TECH.ZS.UN.json: vao 6650 dong, ra 6525 dong, loai 125 dong (thieu khoa: 125, trung: 0)
+2026-12-20 21:06:21,044 | INFO | NY.GDP.PCAP.KD.ZG.json: vao 6650 dong, ra 6525 dong, loai 125 dong (thieu khoa: 125, trung: 0)
+2026-12-20 21:06:21,063 | INFO | Bang ISO-3166: vao 249 dong, ra 249 dong, thieu khoa: 0, trung: 0
+2026-12-20 21:06:21,069 | INFO | Hop nhat hoan tat: 6525 dong
+2026-12-20 21:06:21,104 | INFO | Hoan tat giai doan nap: 6525 dong -> data/interim/du_lieu_api_tho.csv
+2026-12-20 21:06:21,105 | INFO | Bat dau lam sach: 6525 dong, 8 cot.
+2026-12-20 21:06:21,217 | INFO | Hoan tat lam sach: 6525 -> 5243 dong (thieu khoa: 0, ma vung: 1150, thieu ca 3 chi so: 132, trung: 0, thoi gian: 0.1126s)
+2026-12-20 21:06:21,251 | INFO | Hoan tat giai doan lam-sach: 6525 -> 5243 dong | thong_ke={'gia_tri_thieu': 6019, 'ban_ghi_trung': 0, 'kieu_sai': 0, 'danh_muc_chuan_hoa': 0} -> data/processed/du_lieu_sach.csv
+2026-12-20 21:06:21,443 | INFO | Hoan tat giai doan phan-tich: xuat 4 bang CSV vao ket_qua/bang
+2026-12-20 21:06:22,408 | INFO | Hoan tat giai doan bieu-do: xuat 3 hinh PNG vao ket_qua/hinh
+2026-12-20 21:06:22,409 | INFO | Hoan tat giai_doan=tat-ca trong 1.661 giay
